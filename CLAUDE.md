@@ -109,6 +109,6 @@ render (New must be dark, Full fully lit; the lit area must match the %).
 - **Biome** is the linter+formatter (config in `biome.json`): single quotes, no
   semicolons, no trailing commas, 2-space indent, 100-col width.
 - Tests use `bun:test`. Worker tests stub `__STATIC_CONTENT_MANIFEST`,
-  `hono/cloudflare-workers`, and the Cache API, and set `request.cf` on a real
+  `@hono/cloudflare-workers`, and the Cache API, and set `request.cf` on a real
   `Request` driven through `app.fetch` (see `src/index.test.ts`).
 - No em-dashes in copy or comments.
